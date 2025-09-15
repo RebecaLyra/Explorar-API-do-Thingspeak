@@ -1,0 +1,121 @@
+/* Estilos base */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: linear-gradient(135deg, #f0f2f5, #e8ebf2);
+    color: #2c2c2c;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cabeçalho e rodapé */
+header, footer {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+header h1 {
+    color: #7c3aed;
+    font-size: 2.4rem;
+    margin: 0;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+}
+
+footer {
+    font-size: 0.9rem;
+    color: #666;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+/* Container principal */
+main {
+    width: 100%;
+    max-width: 1400px;
+    padding: 10px;
+}
+
+/* Controle de visualização */
+.view-control-container {
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    transition: box-shadow 0.3s ease;
+}
+
+.view-control-container:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.view-control-container label {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #333;
+}
+
+.view-control-container select {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #f9fafb;
+    transition: all 0.3s ease;
+}
+
+.view-control-container select:focus {
+    outline: none;
+    border-color: #7c3aed;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.25);
+}
+
+/* Informações de atualização */
+#last-update-info {
+    text-align: center;
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Grid de gráficos */
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 25px;
+}
+
+/* Cartões */
+.chart-card {
+    background: #ffffff;
+    padding: 22px 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.chart-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.chart-card h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #222;
+    font-size: 1.4rem;
+    font-weight: 600;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 8px;
+}

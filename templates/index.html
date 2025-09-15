@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Visualização | ThingSpeak</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns"></script>
+</head>
+<body>
+    <header>
+        <h1>Monitoramento IOT</h1>
+    </header>
+
+    <main>
+        <div class="view-control-container">
+            <label for="viewControl">Exibir dados:</label>
+            <select id="viewControl">
+                <option value="10">Últimas 10 Leituras</option>
+                <option value="50">Últimas 50 Leituras</option>
+                <option value="100" selected>Últimas 100 Leituras</option>
+                <option value="last_hour">Última Hora</option>
+                <option value="last_24_hours">Últimas 24 Horas</option>
+                <option value="all">Todas as Leituras (Máx. 8000)</option>
+            </select>
+        </div>
+        
+        <div id="last-update-info">
+            Carregando dados...
+        </div>
+
+        <div id="charts-container" class="charts-grid">
+            </div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Rebeca Lyra da Silva, TADS033.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
